@@ -112,7 +112,7 @@ Education
 Brigham Young University–Idaho
 :::
 ::: {.timeline-date}
-Expected December 2027
+Expected December 2028
 :::
 Emphasis: Software Engineering / Cyber Security
 :::
