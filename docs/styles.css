@@ -690,3 +690,8 @@ html {
   box-shadow: 0 0 0 1px rgba(255,255,255,0.18), 0 30px 70px rgba(0,0,0,0.45);
   background: #ffffff;
 }
+
+.skill-groups {
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 2rem;
+}

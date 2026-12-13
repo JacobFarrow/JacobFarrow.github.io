@@ -129,6 +129,16 @@ Skills
 [SQL]{.skill-badge}
 :::
 
+**Fundamentals**
+
+::: {.badge-row}
+[Data Structures]{.skill-badge}
+[Algorithms]{.skill-badge}
+[Object-Oriented Design]{.skill-badge}
+[Unit Testing]{.skill-badge}
+[Code Review]{.skill-badge}
+:::
+
 **Frameworks & Libraries**
 
 ::: {.badge-row}
@@ -165,10 +175,7 @@ Skills
 **Practices**
 
 ::: {.badge-row}
-[Code Review]{.skill-badge}
-[Object-Oriented Design]{.skill-badge}
 [RESTful APIs]{.skill-badge}
-[Unit Testing]{.skill-badge}
 [User Stories]{.skill-badge}
 [Agile/Scrum]{.skill-badge}
 :::
