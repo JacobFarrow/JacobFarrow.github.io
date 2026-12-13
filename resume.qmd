@@ -33,7 +33,7 @@ September 2026 – Present
 :::
 - Write and maintain C# code for department applications as part of a student engineering team.
 - Carry out code reviews of teammates' C# changes, catching bugs and keeping the codebase consistent.
-- Built the department's Team Schedule portal, used to track working hours, work cards and assignments.
+- Built the department's Team Portal, used to track working hours, work cards and assignments.
 - Write user stories for task cards and MudBlazor documentation for the university's .NET solution template.
 :::
 
@@ -77,7 +77,7 @@ Projects
 :::
 
 ::: {.timeline-item}
-### Team Schedule Portal
+### Team Portal
 ::: {.timeline-role}
 C#, .NET 10, Blazor, MudBlazor, EF Core, ASP.NET Core Identity, Azure SQL, GitHub Actions
 :::
