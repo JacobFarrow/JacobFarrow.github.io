@@ -8,7 +8,7 @@ website:
   title: "Jacob Farrow"
   description: "Software Engineer & Computer Science Student"
   navbar:
-    background: dark
+    background: light
     left:
       - href: index.qmd
         text: Home

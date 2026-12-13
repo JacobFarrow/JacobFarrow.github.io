@@ -1,113 +1,141 @@
 ---
-pagetitle: "Jacob Farrow"
-page-layout: full
+pagetitle: "Jacob Farrow | Software Engineer"
+page-layout: custom
 ---
 
-::: {.hero}
-::: {.now-pill}
-Now: Junior Software Engineer at BYU-Idaho
-:::
-# Jacob Farrow
-::: {.hero-subtitle}
-Software Engineer
-:::
-::: {.hero-tagline}
-I build C#/.NET applications with Blazor, ASP.NET Core and Entity Framework Core. I'm a Junior Software Engineer at Brigham Young University–Idaho, where I designed and built the scheduling and task portal my department uses, and I'm studying Computer Science with an expected graduation of December 2027.
-:::
-::: {.hero-buttons}
-[View Resume](resume.qmd){.btn-hero .btn-hero-primary}
-[Download Resume (PDF)](files/Jacob_Farrow_Resume.pdf){.btn-hero .btn-hero-outline download="Jacob_Farrow_Resume.pdf"}
-[GitHub Profile](https://github.com/JacobFarrow){.btn-hero .btn-hero-outline}
-:::
-:::
+```{=html}
+<div class="wrap">
 
-::: {.section-title}
-Featured Project
-:::
+<section class="hero-v2">
+  <h1>Jacob Farrow</h1>
+  <div class="role">Junior Software Engineer at Brigham Young University–Idaho</div>
+  <p class="intro">I build C#/.NET web applications with Blazor, ASP.NET Core and Entity Framework Core. I designed and built the scheduling and task portal my department uses, and I'm finishing a Computer Science degree, graduating December 2027.</p>
+  <div class="hero-buttons">
+    <a class="btn-hero btn-hero-primary" href="resume.html">View resume</a>
+    <a class="btn-hero btn-hero-outline" href="files/Jacob_Farrow_Resume.pdf" download="Jacob_Farrow_Resume.pdf">Download PDF</a>
+    <a class="btn-hero btn-hero-outline" href="https://github.com/JacobFarrow">GitHub</a>
+  </div>
+</section>
 
-::: {.feature-card}
-::: {.feature-label}
-In use by my department
-:::
-### Team Schedule Portal
-A multi-team web app where staff enter their weekly hours on a drag-to-add calendar with repeating shifts, schedule meetings, and track work on a Kanban task board with a review stage. Supervisors and employees get different access, each group only sees its own data, and board changes appear live for everyone.
+<section class="schedule" aria-labelledby="schedule-title">
+  <div class="schedule-head">
+    <h2 id="schedule-title">My schedule so far</h2>
+    <span>2022 to graduation</span>
+  </div>
+  <div class="schedule-scroll">
+    <div class="gantt" role="img" aria-label="Career timeline: full-time volunteer and team lead 2022 to 2024; Assistive Technology Technician, March 2024 to March 2025; Classroom Technology Technician, June 2025 to September 2026; Junior Software Engineer from September 2026; graduating December 2027.">
+      <div class="gantt-years"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span><span>2027</span></div>
+      <div class="gantt-body">
+        <div class="now-line" style="--at:81.94%"><span>Now</span></div>
+        <div class="lane">
+          <div class="block lead fuzzy" style="--start:0%;--len:33.33%;--delay:.05s"><strong>Volunteer &amp; Team Lead</strong><small>2022 – 2024</small></div>
+        </div>
+        <div class="lane">
+          <div class="block council" style="--start:36.11%;--len:16.67%;--delay:.2s"><strong>Assistive Tech</strong><small>Northamptonshire CC</small></div>
+        </div>
+        <div class="lane">
+          <div class="block tech" style="--start:56.94%;--len:20.83%;--delay:.35s"><strong>Classroom Tech</strong><small>BYU-Idaho</small></div>
+        </div>
+        <div class="lane">
+          <div class="lane-label" style="--end:77.78%"><strong>Junior Software Engineer</strong><small>BYU-Idaho, Sep 2026 onwards</small></div>
+          <div class="block eng" style="--start:77.78%;--len:4.17%;--delay:.5s"></div>
+          <div class="block ahead" style="--start:81.94%;--len:16.67%"></div>
+        </div>
+        <div class="lane lane-short">
+          <div class="grad">BSc Computer Science, December 2027</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-- Role-based access, end-of-day reports and Excel exports of hours and meetings
-- Split into Core, Infrastructure and Web layers with 176 xUnit tests
-- GitHub Actions pipeline that builds, tests and deploys to Azure
+<section class="home-section" aria-labelledby="work-title">
+  <h2 id="work-title">What I've built at work</h2>
+  <div class="featured">
+    <div>
+      <span class="in-use">In use by my department</span>
+      <h3>Team Schedule Portal</h3>
+      <p>A web app where staff enter their weekly hours on a drag-to-add calendar, schedule meetings, and track work cards on a Kanban board with a review stage. Supervisors and employees see different things, each team only sees its own data, and board changes show up live for everyone.</p>
+      <ul>
+        <li>Repeating shifts, end-of-day reports and Excel exports of hours and meetings</li>
+        <li>Core, Infrastructure and Web layers with 176 xUnit tests</li>
+        <li>GitHub Actions pipeline that builds, tests and deploys to Azure</li>
+      </ul>
+      <ul class="stack">
+        <li>C#</li><li>.NET 10</li><li>Blazor</li><li>MudBlazor</li><li>EF Core</li><li>ASP.NET Core Identity</li><li>Azure SQL</li><li>GitHub Actions</li>
+      </ul>
+    </div>
+    <div class="week" aria-hidden="true">
+      <div class="day"><b>Mon</b><span class="slot s1" style="--h:3"></span><span class="slot gap" style="--h:1"></span><span class="slot s2" style="--h:2"></span><span class="slot gap" style="--h:2"></span></div>
+      <div class="day"><b>Tue</b><span class="slot gap" style="--h:1"></span><span class="slot s1" style="--h:4"></span><span class="slot s3" style="--h:1"></span><span class="slot gap" style="--h:2"></span></div>
+      <div class="day"><b>Wed</b><span class="slot s1" style="--h:2"></span><span class="slot s3" style="--h:1"></span><span class="slot gap" style="--h:1"></span><span class="slot s1" style="--h:3"></span><span class="slot gap" style="--h:1"></span></div>
+      <div class="day"><b>Thu</b><span class="slot gap" style="--h:2"></span><span class="slot s2" style="--h:3"></span><span class="slot s1" style="--h:2"></span><span class="slot gap" style="--h:1"></span></div>
+      <div class="day"><b>Fri</b><span class="slot s1" style="--h:4"></span><span class="slot gap" style="--h:1"></span><span class="slot s3" style="--h:1"></span><span class="slot gap" style="--h:2"></span></div>
+    </div>
+  </div>
+</section>
 
-::: {.tag-row}
-[C#]{.tag} [.NET 10]{.tag} [Blazor]{.tag} [MudBlazor]{.tag} [EF Core]{.tag} [ASP.NET Core Identity]{.tag} [Azure SQL]{.tag} [GitHub Actions]{.tag}
-:::
-:::
+<section class="home-section" aria-labelledby="projects-title">
+  <h2 id="projects-title">Other projects</h2>
+  <div class="project-list">
+    <div class="project-row">
+      <h3>TaskPortal</h3>
+      <div>
+        <p>Full-stack task and project management app with an ASP.NET Core 8 Web API, JWT sign-in, data kept separate per user and a drag-and-drop Kanban board.</p>
+        <span class="tech">C#, ASP.NET Core, Entity Framework Core, React</span>
+      </div>
+      <a href="https://github.com/JacobFarrow/Task-Management">View code</a>
+    </div>
+    <div class="project-row">
+      <h3>FlashCardApp</h3>
+      <div>
+        <p>Cross-platform mobile flashcard app with local storage, custom study sets and a quiz mode that keeps score.</p>
+        <span class="tech">C#, .NET MAUI, SQLite</span>
+      </div>
+      <a href="https://github.com/JacobFarrow/FlashCardApp">View code</a>
+    </div>
+    <div class="project-row">
+      <h3>Password Manager</h3>
+      <div>
+        <p>Desktop password manager with a Python GUI that encrypts stored credentials at rest.</p>
+        <span class="tech">Python, Tkinter</span>
+      </div>
+      <a href="https://github.com/JacobFarrow/Password_Manager">View code</a>
+    </div>
+    <div class="project-row">
+      <h3>ScanSmith</h3>
+      <div>
+        <p>Offline QR code generator built with a team of five, with custom colours, embedded logos, adjustable pip styles and PNG, SVG and JPG export.</p>
+        <span class="tech">Python, team project</span>
+      </div>
+      <a href="https://github.com/masontuft/ScanSmith">View code</a>
+    </div>
+  </div>
+</section>
 
-::: {.section-title}
-Other Projects
-:::
+<section class="home-section" aria-labelledby="skills-title">
+  <h2 id="skills-title">What I work with</h2>
+  <div class="skill-groups">
+    <div><h3>Languages</h3><p>C#, Python, SQL</p></div>
+    <div><h3>Frameworks</h3><p>ASP.NET Core, Blazor, MudBlazor, Entity Framework Core, React, .NET MAUI</p></div>
+    <div><h3>Testing and delivery</h3><p>xUnit, Moq, GitHub Actions, Azure App Service, Azure SQL</p></div>
+    <div><h3>How I work</h3><p>Code review, user stories, unit testing, object-oriented design, RESTful APIs, Agile/Scrum</p></div>
+  </div>
+</section>
 
-::: {.card-grid}
-::: {.info-card}
-### TaskPortal
-Full-stack task and project management app with an ASP.NET Core 8 Web API, JWT authentication, user-scoped data and a drag-and-drop Kanban board.
+<section class="contact-band">
+  <div>
+    <h2>Get in touch</h2>
+    <p>The quickest way to reach me is by email.</p>
+  </div>
+  <div class="hero-buttons">
+    <a class="btn-hero btn-hero-primary" href="mailto:jacob-farrow@outlook.com">Email me</a>
+    <a class="btn-hero btn-hero-outline" href="https://github.com/JacobFarrow">GitHub</a>
+  </div>
+</section>
 
-::: {.tag-row}
-[C#]{.tag} [ASP.NET Core]{.tag} [EF Core]{.tag} [React]{.tag}
-:::
-
-[View on GitHub →](https://github.com/JacobFarrow/Task-Management){.card-link}
-:::
-
-::: {.info-card}
-### FlashCardApp
-Cross-platform mobile flashcard app with local SQLite storage, custom study sets and a quiz mode with score tracking.
-
-::: {.tag-row}
-[C#]{.tag} [.NET MAUI]{.tag} [SQLite]{.tag}
-:::
-
-[View on GitHub →](https://github.com/JacobFarrow/FlashCardApp){.card-link}
-:::
-
-::: {.info-card}
-### Password Manager
-Desktop password manager with a Python GUI that encrypts stored credentials at rest to protect user data.
-
-::: {.tag-row}
-[Python]{.tag} [Tkinter]{.tag}
-:::
-
-[View on GitHub →](https://github.com/JacobFarrow/Password_Manager){.card-link}
-:::
-
-::: {.info-card}
-### ScanSmith (Team Project)
-Offline, cross-platform QR code generator built with a 5-person team, with custom colours, embedded logos, adjustable pip styles and PNG/SVG/JPG export.
-
-::: {.tag-row}
-[Python]{.tag} [Team of 5]{.tag}
-:::
-
-[View on GitHub →](https://github.com/masontuft/ScanSmith){.card-link}
-:::
-:::
-
-::: {.section-title}
-What I Do
-:::
-
-::: {.card-grid}
-::: {.info-card}
-### Web Applications
-Building web apps with Blazor, ASP.NET Core and Entity Framework Core, from data models and sign-in through to the pages people use every day.
-:::
-
-::: {.info-card}
-### Testing & Delivery
-Writing unit tests with xUnit and Moq, and setting up GitHub Actions pipelines that build, test and deploy to Azure.
-:::
-
-::: {.info-card}
-### Working in a Team
-Writing user stories for task cards, reviewing teammates' C# code, and documenting MudBlazor components for the university's .NET solution template.
-:::
-:::
+</div>
+<script>
+document.querySelectorAll('.schedule-scroll').forEach(function (el) { el.scrollLeft = el.scrollWidth; });
+</script>
+```

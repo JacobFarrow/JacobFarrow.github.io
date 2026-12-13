@@ -1,22 +1,19 @@
 /*-- scss:defaults --*/
 
-$primary: #2b6cb0;
-$body-bg: #f7f9fb;
-$body-color: #1a202c;
-$link-color: $primary;
-$navbar-bg: #1a202c;
-$navbar-fg: #f7f9fb;
-$navbar-hl: #63b3ed;
+$primary: #3346b8;
+$body-bg: #f3f5f4;
+$body-color: #17203a;
+$link-color: #3346b8;
+$navbar-bg: #f3f5f4;
+$navbar-fg: #17203a;
+$navbar-hl: #3346b8;
 
-$font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$font-family-sans-serif: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$headings-font-family: "Bricolage Grotesque", "IBM Plex Sans", sans-serif;
 $headings-font-weight: 700;
 
 /*-- scss:rules --*/
 
 body {
   -webkit-font-smoothing: antialiased;
-}
-
-h1, h2, h3 {
-  letter-spacing: -0.01em;
 }

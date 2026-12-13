@@ -37,7 +37,7 @@ September 2026 – Present
 - Write user stories for task cards and MudBlazor documentation for the university's .NET solution template.
 :::
 
-::: {.timeline-item}
+::: {.timeline-item .c-tech}
 ### Classroom Technology Technician
 ::: {.timeline-role}
 Brigham Young University–Idaho, Rexburg, ID
@@ -49,7 +49,7 @@ June 2025 – September 2026
 - Separated software bugs from hardware faults through root-cause analysis to deliver long-term fixes.
 :::
 
-::: {.timeline-item}
+::: {.timeline-item .c-council}
 ### Assistive Technology Technician
 ::: {.timeline-role}
 Northamptonshire County Council, Northampton, England
@@ -61,7 +61,7 @@ March 2024 – March 2025
 - Partnered with a 2-person development team to improve the reliability of the assistive technology platform.
 :::
 
-::: {.timeline-item}
+::: {.timeline-item .c-lead}
 ### Full-Time Volunteer & Team Lead
 ::: {.timeline-role}
 The Church of Jesus Christ of Latter-day Saints
@@ -106,7 +106,7 @@ Python, Tkinter &nbsp;|&nbsp; [github.com/JacobFarrow/Password_Manager](https://
 Education
 :::
 
-::: {.timeline-item}
+::: {.timeline-item .c-neutral}
 ### Bachelor of Science in Computer Science
 ::: {.timeline-role}
 Brigham Young University–Idaho
