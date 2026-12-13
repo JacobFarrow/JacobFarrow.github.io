@@ -6,11 +6,13 @@ title: "About"
 # About Me
 :::
 
-I'm a Computer Science student at Brigham Young University Idaho, with an expected graduation of December 2027 and an emphasis in Software Engineering and Cyber Security. I'm a C#/.NET developer with hands-on experience across backend APIs (ASP.NET Core), fullstack web development (React/TypeScript), and mobile development (.NET MAUI).
+I'm a Junior Software Engineer at Brigham Young University–Idaho and a Computer Science student there, with an expected graduation of December 2027 and an emphasis in Software Engineering and Cyber Security. Most of my work is in C# and .NET, building web applications with Blazor, ASP.NET Core and Entity Framework Core.
 
-Outside of coursework, I build independent projects focused on API design and authentication — including a full-stack task management app with JWT-secured, user-scoped data, a cross-platform mobile flashcard app, and a desktop password manager with encryption at rest.
+At work I write and maintain C# code as part of a student engineering team, review my teammates' code, write user stories for our task cards, and document MudBlazor components for the university's .NET solution template. I also designed and built the Team Schedule portal, which my department now uses to track working hours, work cards and assignments. It runs on Blazor and Azure SQL, has 176 automated tests, and builds, tests and deploys through GitHub Actions.
 
-My professional background also includes technical support and systems work: I currently support technology infrastructure across a 25-building, 21,000-person campus as a Classroom Technology Technician, resolving an average of 50 tickets per week and performing root-cause analysis to separate software bugs from hardware faults. Previously, as an Assistive Technology Technician, I provided Tier-2 support and translated technical requirements for non-technical users. I've also led teams and coordinated logistics in a full-time capacity, which has strengthened my communication and leadership skills alongside my technical work.
+Outside of work I build my own projects to learn new tools, including a full-stack task management app with an ASP.NET Core API, a cross-platform mobile flashcard app in .NET MAUI, and a desktop password manager in Python.
+
+Before moving into software, I worked as a Classroom Technology Technician at BYU-Idaho, resolving around 50 tickets a week across 25 buildings, and as an Assistive Technology Technician for Northamptonshire County Council in England, where I worked alongside a small development team on the assistive technology platform. I've also led a team of volunteers full time, which taught me a lot about communication and keeping a group organised.
 
 ::: {.hero-buttons}
 [Download Resume (PDF)](files/Jacob_Farrow_Resume.pdf){.btn-hero .btn-hero-primary download="Jacob_Farrow_Resume.pdf"}
@@ -24,18 +26,21 @@ Skills
 [C#]{.skill-badge}
 [Python]{.skill-badge}
 [SQL]{.skill-badge}
-[TypeScript]{.skill-badge}
 [ASP.NET Core]{.skill-badge}
-[.NET MAUI]{.skill-badge}
+[Blazor]{.skill-badge}
+[MudBlazor]{.skill-badge}
 [Entity Framework Core]{.skill-badge}
 [React]{.skill-badge}
+[.NET MAUI]{.skill-badge}
+[xUnit]{.skill-badge}
+[Moq]{.skill-badge}
+[GitHub Actions]{.skill-badge}
+[Azure]{.skill-badge}
 [Git]{.skill-badge}
-[VS Code]{.skill-badge}
-[Rider]{.skill-badge}
+[SQL Server]{.skill-badge}
 [SQLite]{.skill-badge}
-[Swagger]{.skill-badge}
-[JWT/OAuth basics]{.skill-badge}
-[Object-Oriented Design]{.skill-badge}
+[Code Review]{.skill-badge}
+[Unit Testing]{.skill-badge}
 [RESTful APIs]{.skill-badge}
 [Agile/Scrum]{.skill-badge}
 :::

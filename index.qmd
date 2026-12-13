@@ -1,15 +1,18 @@
 ---
-title: "Jacob Farrow"
+pagetitle: "Jacob Farrow"
 page-layout: full
 ---
 
 ::: {.hero}
+::: {.now-pill}
+Now: Junior Software Engineer at BYU-Idaho
+:::
 # Jacob Farrow
 ::: {.hero-subtitle}
 Software Engineer
 :::
 ::: {.hero-tagline}
-C#/.NET developer and Computer Science student at Brigham Young University Idaho (Software Engineering / Cyber Security emphasis) with hands-on experience across backend APIs (ASP.NET Core), fullstack web (React/TypeScript), and mobile (.NET MAUI). I build independent projects in API design and authentication alongside my coursework.
+I build C#/.NET applications with Blazor, ASP.NET Core and Entity Framework Core. I'm a Junior Software Engineer at Brigham Young University–Idaho, where I designed and built the scheduling and task portal my department uses, and I'm studying Computer Science with an expected graduation of December 2027.
 :::
 ::: {.hero-buttons}
 [View Resume](resume.qmd){.btn-hero .btn-hero-primary}
@@ -19,46 +22,70 @@ C#/.NET developer and Computer Science student at Brigham Young University Idaho
 :::
 
 ::: {.section-title}
-Featured Projects
+Featured Project
+:::
+
+::: {.feature-card}
+::: {.feature-label}
+In use by my department
+:::
+### Team Schedule Portal
+A multi-team web app where staff enter their weekly hours on a drag-to-add calendar with repeating shifts, schedule meetings, and track work on a Kanban task board with a review stage. Supervisors and employees get different access, each group only sees its own data, and board changes appear live for everyone.
+
+- Role-based access, end-of-day reports and Excel exports of hours and meetings
+- Split into Core, Infrastructure and Web layers with 176 xUnit tests
+- GitHub Actions pipeline that builds, tests and deploys to Azure
+
+::: {.tag-row}
+[C#]{.tag} [.NET 10]{.tag} [Blazor]{.tag} [MudBlazor]{.tag} [EF Core]{.tag} [ASP.NET Core Identity]{.tag} [Azure SQL]{.tag} [GitHub Actions]{.tag}
+:::
+:::
+
+::: {.section-title}
+Other Projects
 :::
 
 ::: {.card-grid}
 ::: {.info-card}
-::: {.icon}
-🗂️
-:::
 ### TaskPortal
-Full-stack task/project management app — ASP.NET Core 8 Web API + React/TypeScript frontend, JWT authentication, user-scoped data isolation, drag-and-drop Kanban board, and Swagger-documented API.
+Full-stack task and project management app with an ASP.NET Core 8 Web API, JWT authentication, user-scoped data and a drag-and-drop Kanban board.
+
+::: {.tag-row}
+[C#]{.tag} [ASP.NET Core]{.tag} [EF Core]{.tag} [React]{.tag}
+:::
 
 [View on GitHub →](https://github.com/JacobFarrow/Task-Management){.card-link}
 :::
 
 ::: {.info-card}
-::: {.icon}
-📱
-:::
 ### FlashCardApp
-Cross-platform mobile flashcard app built in .NET MAUI with local SQLite persistence, custom study sets, and a quiz mode with score tracking.
+Cross-platform mobile flashcard app with local SQLite storage, custom study sets and a quiz mode with score tracking.
+
+::: {.tag-row}
+[C#]{.tag} [.NET MAUI]{.tag} [SQLite]{.tag}
+:::
 
 [View on GitHub →](https://github.com/JacobFarrow/FlashCardApp){.card-link}
 :::
 
 ::: {.info-card}
-::: {.icon}
-🔐
-:::
 ### Password Manager
-Desktop password manager with a Python/Tkinter GUI that encrypts stored credentials at rest to protect user data.
+Desktop password manager with a Python GUI that encrypts stored credentials at rest to protect user data.
+
+::: {.tag-row}
+[Python]{.tag} [Tkinter]{.tag}
+:::
 
 [View on GitHub →](https://github.com/JacobFarrow/Password_Manager){.card-link}
 :::
 
 ::: {.info-card}
-::: {.icon}
-🔳
-:::
 ### ScanSmith (Team Project)
-Offline, cross-platform QR code generator built in Python with a 5-person team — customizable colors, embedded logos, adjustable pip styles, and PNG/SVG/JPG export.
+Offline, cross-platform QR code generator built with a 5-person team, with custom colours, embedded logos, adjustable pip styles and PNG/SVG/JPG export.
+
+::: {.tag-row}
+[Python]{.tag} [Team of 5]{.tag}
+:::
 
 [View on GitHub →](https://github.com/masontuft/ScanSmith){.card-link}
 :::
@@ -70,26 +97,17 @@ What I Do
 
 ::: {.card-grid}
 ::: {.info-card}
-::: {.icon}
-💻
-:::
-### Backend & Fullstack Development
-Building APIs and web apps with ASP.NET Core, Entity Framework Core, React, and TypeScript, including JWT/OAuth-based authentication.
+### Web Applications
+Building web apps with Blazor, ASP.NET Core and Entity Framework Core, from data models and sign-in through to the pages people use every day.
 :::
 
 ::: {.info-card}
-::: {.icon}
-📲
-:::
-### Mobile Development
-Cross-platform mobile apps with .NET MAUI and SQLite, from UI design to local data persistence.
+### Testing & Delivery
+Writing unit tests with xUnit and Moq, and setting up GitHub Actions pipelines that build, test and deploy to Azure.
 :::
 
 ::: {.info-card}
-::: {.icon}
-🖥️
-:::
-### Systems & Technical Support
-Supporting technology infrastructure across a 25-building, 21,000-person campus, resolving ~50 tickets/week and performing root-cause analysis on recurring system failures.
+### Working in a Team
+Writing user stories for task cards, reviewing teammates' C# code, and documenting MudBlazor components for the university's .NET solution template.
 :::
 :::

@@ -2,16 +2,13 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.8.26">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Jacob Farrow</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -35,14 +32,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-09eb67c47b955c81b797ca7ebdc064ea.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0749f561707b475534fc30363d16f2fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -124,115 +122,101 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Jacob Farrow</h1>
+
+
+
+<div class="hero">
+<div class="now-pill">
+<p>Now: Junior Software Engineer at BYU-Idaho</p>
 </div>
-
-
-
-<div class="quarto-title-meta column-page">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
-<section id="jacob-farrow" class="level1 hero">
+<section id="jacob-farrow" class="level1">
 <h1>Jacob Farrow</h1>
 <div class="hero-subtitle">
 <p>Software Engineer</p>
 </div>
 <div class="hero-tagline">
-<p>C#/.NET developer and Computer Science student at Brigham Young University Idaho (Software Engineering / Cyber Security emphasis) with hands-on experience across backend APIs (ASP.NET Core), fullstack web (React/TypeScript), and mobile (.NET MAUI). I build independent projects in API design and authentication alongside my coursework.</p>
+<p>I build C#/.NET applications with Blazor, ASP.NET Core and Entity Framework Core. I’m a Junior Software Engineer at Brigham Young University–Idaho, where I designed and built the scheduling and task portal my department uses, and I’m studying Computer Science with an expected graduation of December 2027.</p>
 </div>
 <div class="hero-buttons">
 <p><a href="./resume.html" class="btn-hero btn-hero-primary">View Resume</a> <a href="files/Jacob_Farrow_Resume.pdf" class="btn-hero btn-hero-outline" download="Jacob_Farrow_Resume.pdf">Download Resume (PDF)</a> <a href="https://github.com/JacobFarrow" class="btn-hero btn-hero-outline">GitHub Profile</a></p>
 </div>
 </section>
+</div>
 <div class="section-title">
-<p>Featured Projects</p>
+<p>Featured Project</p>
+</div>
+<div class="feature-card">
+<div class="feature-label">
+<p>In use by my department</p>
+</div>
+<section id="team-schedule-portal" class="level3">
+<h3 class="anchored" data-anchor-id="team-schedule-portal">Team Schedule Portal</h3>
+<p>A multi-team web app where staff enter their weekly hours on a drag-to-add calendar with repeating shifts, schedule meetings, and track work on a Kanban task board with a review stage. Supervisors and employees get different access, each group only sees its own data, and board changes appear live for everyone.</p>
+<ul>
+<li>Role-based access, end-of-day reports and Excel exports of hours and meetings</li>
+<li>Split into Core, Infrastructure and Web layers with 176 xUnit tests</li>
+<li>GitHub Actions pipeline that builds, tests and deploys to Azure</li>
+</ul>
+<div class="tag-row">
+<p><span class="tag">C#</span> <span class="tag">.NET 10</span> <span class="tag">Blazor</span> <span class="tag">MudBlazor</span> <span class="tag">EF Core</span> <span class="tag">ASP.NET Core Identity</span> <span class="tag">Azure SQL</span> <span class="tag">GitHub Actions</span></p>
+</div>
+</section>
+</div>
+<div class="section-title">
+<p>Other Projects</p>
 </div>
 <div class="card-grid">
-<div class="info-card">
-<div class="icon">
-<p>🗂️</p>
-</div>
-<section id="taskportal" class="level3">
+<section id="taskportal" class="level3 info-card">
 <h3 class="anchored" data-anchor-id="taskportal">TaskPortal</h3>
-<p>Full-stack task/project management app — ASP.NET Core 8 Web API + React/TypeScript frontend, JWT authentication, user-scoped data isolation, drag-and-drop Kanban board, and Swagger-documented API.</p>
+<p>Full-stack task and project management app with an ASP.NET Core 8 Web API, JWT authentication, user-scoped data and a drag-and-drop Kanban board.</p>
+<div class="tag-row">
+<p><span class="tag">C#</span> <span class="tag">ASP.NET Core</span> <span class="tag">EF Core</span> <span class="tag">React</span></p>
+</div>
 <p><a href="https://github.com/JacobFarrow/Task-Management" class="card-link">View on GitHub →</a></p>
 </section>
-</div>
-<div class="info-card">
-<div class="icon">
-<p>📱</p>
-</div>
-<section id="flashcardapp" class="level3">
+<section id="flashcardapp" class="level3 info-card">
 <h3 class="anchored" data-anchor-id="flashcardapp">FlashCardApp</h3>
-<p>Cross-platform mobile flashcard app built in .NET MAUI with local SQLite persistence, custom study sets, and a quiz mode with score tracking.</p>
+<p>Cross-platform mobile flashcard app with local SQLite storage, custom study sets and a quiz mode with score tracking.</p>
+<div class="tag-row">
+<p><span class="tag">C#</span> <span class="tag">.NET MAUI</span> <span class="tag">SQLite</span></p>
+</div>
 <p><a href="https://github.com/JacobFarrow/FlashCardApp" class="card-link">View on GitHub →</a></p>
 </section>
-</div>
-<div class="info-card">
-<div class="icon">
-<p>🔐</p>
-</div>
-<section id="password-manager" class="level3">
+<section id="password-manager" class="level3 info-card">
 <h3 class="anchored" data-anchor-id="password-manager">Password Manager</h3>
-<p>Desktop password manager with a Python/Tkinter GUI that encrypts stored credentials at rest to protect user data.</p>
+<p>Desktop password manager with a Python GUI that encrypts stored credentials at rest to protect user data.</p>
+<div class="tag-row">
+<p><span class="tag">Python</span> <span class="tag">Tkinter</span></p>
+</div>
 <p><a href="https://github.com/JacobFarrow/Password_Manager" class="card-link">View on GitHub →</a></p>
 </section>
-</div>
-<div class="info-card">
-<div class="icon">
-<p>🔳</p>
-</div>
-<section id="scansmith-team-project" class="level3">
+<section id="scansmith-team-project" class="level3 info-card">
 <h3 class="anchored" data-anchor-id="scansmith-team-project">ScanSmith (Team Project)</h3>
-<p>Offline, cross-platform QR code generator built in Python with a 5-person team — customizable colors, embedded logos, adjustable pip styles, and PNG/SVG/JPG export.</p>
+<p>Offline, cross-platform QR code generator built with a 5-person team, with custom colours, embedded logos, adjustable pip styles and PNG/SVG/JPG export.</p>
+<div class="tag-row">
+<p><span class="tag">Python</span> <span class="tag">Team of 5</span></p>
+</div>
 <p><a href="https://github.com/masontuft/ScanSmith" class="card-link">View on GitHub →</a></p>
 </section>
-</div>
 </div>
 <div class="section-title">
 <p>What I Do</p>
 </div>
 <div class="card-grid">
-<div class="info-card">
-<div class="icon">
-<p>💻</p>
-</div>
-<section id="backend-fullstack-development" class="level3">
-<h3 class="anchored" data-anchor-id="backend-fullstack-development">Backend &amp; Fullstack Development</h3>
-<p>Building APIs and web apps with ASP.NET Core, Entity Framework Core, React, and TypeScript, including JWT/OAuth-based authentication.</p>
+<section id="web-applications" class="level3 info-card">
+<h3 class="anchored" data-anchor-id="web-applications">Web Applications</h3>
+<p>Building web apps with Blazor, ASP.NET Core and Entity Framework Core, from data models and sign-in through to the pages people use every day.</p>
 </section>
-</div>
-<div class="info-card">
-<div class="icon">
-<p>📲</p>
-</div>
-<section id="mobile-development" class="level3">
-<h3 class="anchored" data-anchor-id="mobile-development">Mobile Development</h3>
-<p>Cross-platform mobile apps with .NET MAUI and SQLite, from UI design to local data persistence.</p>
+<section id="testing-delivery" class="level3 info-card">
+<h3 class="anchored" data-anchor-id="testing-delivery">Testing &amp; Delivery</h3>
+<p>Writing unit tests with xUnit and Moq, and setting up GitHub Actions pipelines that build, test and deploy to Azure.</p>
 </section>
-</div>
-<div class="info-card">
-<div class="icon">
-<p>🖥️</p>
-</div>
-<section id="systems-technical-support" class="level3">
-<h3 class="anchored" data-anchor-id="systems-technical-support">Systems &amp; Technical Support</h3>
-<p>Supporting technology infrastructure across a 25-building, 21,000-person campus, resolving ~50 tickets/week and performing root-cause analysis on recurring system failures.</p>
+<section id="working-in-a-team" class="level3 info-card">
+<h3 class="anchored" data-anchor-id="working-in-a-team">Working in a Team</h3>
+<p>Writing user stories for task cards, reviewing teammates’ C# code, and documenting MudBlazor components for the university’s .NET solution template.</p>
 </section>
-</div>
 </div>
 
 

@@ -239,3 +239,122 @@ a {
   margin-bottom: 1.25rem;
   color: #1a202c;
 }
+
+/* ===== Refresh: hero ===== */
+.hero {
+  background: radial-gradient(1200px 400px at 50% -10%, #dbeafe 0%, #eef4fb 45%, #f7f9fb 100%);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.now-pill {
+  display: inline-block;
+  background: #ffffff;
+  border: 1px solid #bfd6ef;
+  color: #2b6cb0;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.95rem;
+  border-radius: 999px;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 2px 8px rgba(43,108,176,0.08);
+}
+
+.now-pill::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #38a169;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+  box-shadow: 0 0 0 3px rgba(56,161,105,0.2);
+}
+
+.hero .hero-tagline {
+  max-width: 720px;
+}
+
+/* ===== Refresh: featured project ===== */
+.feature-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 5px solid #2b6cb0;
+  border-radius: 14px;
+  padding: 2rem 2.25rem;
+  margin: 1.5rem 0 1rem 0;
+  box-shadow: 0 10px 30px rgba(26,32,44,0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px rgba(26,32,44,0.1);
+}
+
+.feature-card h3 {
+  margin-top: 0.25rem;
+  font-size: 1.5rem;
+}
+
+.feature-card p,
+.feature-card li {
+  color: #4a5568;
+}
+
+.feature-card ul {
+  margin-bottom: 1rem;
+}
+
+.feature-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #38a169;
+}
+
+/* ===== Refresh: tags ===== */
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.9rem;
+}
+
+.tag-row p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+}
+
+.tag {
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+  padding: 0.2rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.info-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-card .card-link {
+  margin-top: auto;
+  padding-top: 0.9rem;
+}
+
+.now-pill p {
+  display: inline;
+  margin: 0;
+}
+
+.info-card > p:last-child {
+  margin-top: auto;
+}

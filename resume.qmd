@@ -17,23 +17,36 @@ Rexburg, ID &nbsp;|&nbsp; (208) 948-7626 &nbsp;|&nbsp;
 :::
 :::
 
-C#/.NET developer and Computer Science student (BYU-Idaho) with hands-on experience across backend APIs (ASP.NET Core), fullstack web (React/TypeScript), and mobile (.NET MAUI). Currently supports technology infrastructure for a 25-building, 21,000-person campus while building independent projects in API design and authentication.
+Junior Software Engineer at BYU-Idaho and Computer Science student building C#/.NET applications with Blazor, ASP.NET Core, React/TypeScript and Entity Framework Core. Designed and built the scheduling and task portal my department uses, backed by automated tests and CI/CD.
 
 ::: {.section-title}
 Professional Experience
 :::
 
 ::: {.timeline-item}
-### Classroom Technology Technician
+### Junior Software Engineer
 ::: {.timeline-role}
-Brigham Young University Idaho, Rexburg, ID
+Brigham Young University–Idaho, Rexburg, ID
 :::
 ::: {.timeline-date}
-June 2025 – Present
+September 2026 – Present
 :::
-- Resolve an average of 50 IT tickets per week with same-day turnaround, supporting technology across 25 buildings serving 20,000+ students and 1,000 faculty.
-- Diagnose recurring system failures through root-cause analysis, distinguishing software bugs from hardware faults to implement long-term fixes instead of repeat patches.
-- Triage and prioritize critical outages using an agile approach to ticket resolution, minimizing disruption to faculty and students.
+- Write and maintain C# code for department applications as part of a student engineering team.
+- Carry out code reviews of teammates' C# changes, catching bugs and keeping the codebase consistent.
+- Built the department's Team Schedule portal, used to track working hours, work cards and assignments.
+- Write user stories for task cards and MudBlazor documentation for the university's .NET solution template.
+:::
+
+::: {.timeline-item}
+### Classroom Technology Technician
+::: {.timeline-role}
+Brigham Young University–Idaho, Rexburg, ID
+:::
+::: {.timeline-date}
+June 2025 – September 2026
+:::
+- Resolved an average of 50 IT tickets per week, same day, across 25 buildings serving 20,000+ students.
+- Separated software bugs from hardware faults through root-cause analysis to deliver long-term fixes.
 :::
 
 ::: {.timeline-item}
@@ -45,8 +58,7 @@ Northamptonshire County Council, Northampton, England
 March 2024 – March 2025
 :::
 - Programmed and configured 100+ assistive technology units per week for vulnerable service users, helping cut hospital time roughly in half by enabling safe, independent living at home.
-- Partnered with a 2-person development team to improve software reliability and the day-to-day experience of the assistive technology platform.
-- Delivered Tier-2 technical support, diagnosing software/hardware integration issues and translating technical requirements for non-technical clients and caregivers.
+- Partnered with a 2-person development team to improve the reliability of the assistive technology platform.
 :::
 
 ::: {.timeline-item}
@@ -57,8 +69,7 @@ The Church of Jesus Christ of Latter-day Saints
 ::: {.timeline-date}
 2022 – 2024
 :::
-- Led daily outreach and public-speaking sessions to engage community members, strengthening communication skills in a high-pressure, full-time environment.
-- Directed regional workflows and logistics for a team of volunteers, coordinating schedules and priorities to keep the group productive and aligned on goals.
+- Led a team of volunteers, coordinating schedules and logistics, and ran daily public-speaking sessions.
 :::
 
 ::: {.section-title}
@@ -66,12 +77,13 @@ Projects
 :::
 
 ::: {.timeline-item}
-### TaskPortal
+### Team Schedule Portal
 ::: {.timeline-role}
-C#, ASP.NET Core 8, Entity Framework Core, React, TypeScript, JWT &nbsp;|&nbsp; [github.com/JacobFarrow/Task-Management](https://github.com/JacobFarrow/Task-Management)
+C#, .NET 10, Blazor, MudBlazor, EF Core, ASP.NET Core Identity, Azure SQL, GitHub Actions
 :::
-- Built a full-stack task/project management app with an ASP.NET Core Web API backend and a React + TypeScript frontend, including JWT authentication and user-scoped data isolation.
-- Implemented a drag-and-drop Kanban board across multiple projects with task priority levels, due dates, and overdue-task highlighting; documented the API with Swagger.
+- Built a multi-team web app, used by my department, where staff enter weekly hours on a drag-to-add calendar with repeating shifts, schedule meetings, and track work on a Kanban task board with a review stage.
+- Added role-based access for supervisors and employees with per-group data isolation, live board updates across users, end-of-day reports and Excel exports of hours and meetings.
+- Split into Core, Infrastructure and Web layers, with 176 xUnit tests and a GitHub Actions pipeline to Azure.
 :::
 
 ::: {.timeline-item}
@@ -79,8 +91,7 @@ C#, ASP.NET Core 8, Entity Framework Core, React, TypeScript, JWT &nbsp;|&nbsp; 
 ::: {.timeline-role}
 C#, .NET MAUI, SQLite &nbsp;|&nbsp; [github.com/JacobFarrow/FlashCardApp](https://github.com/JacobFarrow/FlashCardApp)
 :::
-- Developed a cross-platform mobile flashcard app in .NET MAUI with local SQLite persistence, letting users create, edit, and organize custom study sets.
-- Built a quiz mode with answer reveal and score tracking to reinforce active recall.
+- Built a cross-platform mobile flashcard app with SQLite storage, custom study sets and a scored quiz mode.
 :::
 
 ::: {.timeline-item}
@@ -91,15 +102,6 @@ Python, Tkinter &nbsp;|&nbsp; [github.com/JacobFarrow/Password_Manager](https://
 - Built a desktop password manager with a Python GUI that encrypts stored credentials at rest to protect user data.
 :::
 
-::: {.timeline-item}
-### ScanSmith — Team Project
-::: {.timeline-role}
-Python &nbsp;|&nbsp; [github.com/masontuft/ScanSmith](https://github.com/masontuft/ScanSmith)
-:::
-- Built an offline, cross-platform QR code generator in Python with a 5-person team, supporting customizable colors, embedded logos, adjustable pip styles, and PNG/SVG/JPG export.
-- Served as documentation lead, maintaining project specs and README throughout development.
-:::
-
 ::: {.section-title}
 Education
 :::
@@ -107,7 +109,7 @@ Education
 ::: {.timeline-item}
 ### Bachelor of Science in Computer Science
 ::: {.timeline-role}
-Brigham Young University Idaho
+Brigham Young University–Idaho
 :::
 ::: {.timeline-date}
 Expected December 2027
@@ -125,33 +127,48 @@ Skills
 [C#]{.skill-badge}
 [Python]{.skill-badge}
 [SQL]{.skill-badge}
-[TypeScript]{.skill-badge}
 :::
 
 **Frameworks & Libraries**
 
 ::: {.badge-row}
 [ASP.NET Core]{.skill-badge}
-[.NET MAUI]{.skill-badge}
+[Blazor]{.skill-badge}
+[MudBlazor]{.skill-badge}
 [Entity Framework Core]{.skill-badge}
 [React]{.skill-badge}
+[.NET MAUI]{.skill-badge}
+:::
+
+**Testing & DevOps**
+
+::: {.badge-row}
+[xUnit]{.skill-badge}
+[Moq]{.skill-badge}
+[GitHub Actions (CI/CD)]{.skill-badge}
+[Azure App Service]{.skill-badge}
+[Azure SQL]{.skill-badge}
 :::
 
 **Tools & Platforms**
 
 ::: {.badge-row}
 [Git]{.skill-badge}
+[GitHub]{.skill-badge}
 [VS Code]{.skill-badge}
 [Rider]{.skill-badge}
 [SQLite]{.skill-badge}
+[SQL Server]{.skill-badge}
 [Swagger]{.skill-badge}
-[JWT/OAuth basics]{.skill-badge}
 :::
 
-**Concepts**
+**Practices**
 
 ::: {.badge-row}
+[Code Review]{.skill-badge}
 [Object-Oriented Design]{.skill-badge}
 [RESTful APIs]{.skill-badge}
+[Unit Testing]{.skill-badge}
+[User Stories]{.skill-badge}
 [Agile/Scrum]{.skill-badge}
 :::
