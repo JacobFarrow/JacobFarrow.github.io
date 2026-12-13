@@ -683,3 +683,10 @@ html {
   width: 100%;
   height: auto;
 }
+
+.shot {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.18), 0 30px 70px rgba(0,0,0,0.45);
+  background: #ffffff;
+}

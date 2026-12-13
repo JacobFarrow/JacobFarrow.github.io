@@ -35,7 +35,7 @@ page-layout: custom
       </ul>
     </div>
     <figure class="shot">
-      <img src="files/img/team-portal.webp" width="1600" height="863" alt="The Team Portal's My Schedule page, showing a week of working hours on a calendar with times when everyone is in highlighted in green.">
+      <img src="files/img/team-portal.webp" width="1574" height="1071" alt="The Team Portal's My Schedule page, showing a week of working hours on a calendar with times when everyone is in highlighted in green.">
     </figure>
   </div>
 </section>
