@@ -660,3 +660,26 @@ html {
 .skill-groups {
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
 }
+
+.featured {
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.featured > div:first-child {
+  max-width: 70ch;
+}
+
+.shot {
+  margin: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.14);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}

@@ -34,13 +34,9 @@ page-layout: custom
         <li>C#</li><li>.NET 10</li><li>Blazor</li><li>MudBlazor</li><li>EF Core</li><li>ASP.NET Core Identity</li><li>Azure SQL</li><li>GitHub Actions</li>
       </ul>
     </div>
-    <div class="week" aria-hidden="true">
-      <div class="day"><b>Mon</b><span class="slot s1" style="--h:3"></span><span class="slot gap" style="--h:1"></span><span class="slot s2" style="--h:2"></span><span class="slot gap" style="--h:2"></span></div>
-      <div class="day"><b>Tue</b><span class="slot gap" style="--h:1"></span><span class="slot s1" style="--h:4"></span><span class="slot s3" style="--h:1"></span><span class="slot gap" style="--h:2"></span></div>
-      <div class="day"><b>Wed</b><span class="slot s1" style="--h:2"></span><span class="slot s3" style="--h:1"></span><span class="slot gap" style="--h:1"></span><span class="slot s1" style="--h:3"></span><span class="slot gap" style="--h:1"></span></div>
-      <div class="day"><b>Thu</b><span class="slot gap" style="--h:2"></span><span class="slot s2" style="--h:3"></span><span class="slot s1" style="--h:2"></span><span class="slot gap" style="--h:1"></span></div>
-      <div class="day"><b>Fri</b><span class="slot s1" style="--h:4"></span><span class="slot gap" style="--h:1"></span><span class="slot s3" style="--h:1"></span><span class="slot gap" style="--h:2"></span></div>
-    </div>
+    <figure class="shot">
+      <img src="files/img/team-portal.webp" width="1600" height="863" alt="The Team Portal's My Schedule page, showing a week of working hours on a calendar with times when everyone is in highlighted in green.">
+    </figure>
   </div>
 </section>
 
